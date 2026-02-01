@@ -1,0 +1,32 @@
+[bar/main]
+width = 100%
+height = 28
+background = #000000
+foreground = #FFFFFF
+modules-left = workspaces
+modules-right = volume date
+
+[module/workspaces]
+type = internal/bspwm
+pin-workspaces = true
+label-focused = %name%
+label-occupied = %name%
+label-empty = %name%
+label-urgent = %name%
+format = <label>
+label-focused-foreground = #FF0000
+label-focused-background = #000000
+label-occupied-foreground = #FFFFFF
+label-occupied-background = #000000
+label-empty-foreground = #555555
+label-empty-background = #000000
+label-urgent-foreground = #FF0000
+label-urgent-background = #000000
+
+[module/volume]
+type = internal/volume
+format = "VOL %volume%%"
+
+[module/date]
+type = internal/date
+format = %Y-%m-%d %H:%M

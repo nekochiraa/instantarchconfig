@@ -1,0 +1,38 @@
+# Modifier
+super = Mod4
+
+# Terminal
+super + Return
+    kitty
+
+# Launcher
+super + d
+    rofi -show drun
+
+# Close window
+super + Shift + q
+    bspc node -c
+
+# Reload bspwm
+super + Shift + r
+    bspc wm -r
+
+# Fullscreen
+super + f
+    bspc node -t fullscreen
+
+# Switch desktops
+super + {1-5}
+    bspc desktop -f {I,II,III,IV,V}
+
+# Move windows to desktop
+super + Shift + {1-5}
+    bspc node -d {I,II,III,IV,V}
+
+# Focus windows
+super + {h,j,k,l}
+    bspc node -f {west,south,north,east}
+
+# Move windows
+super + Shift + {h,j,k,l}
+    bspc node -s {west,south,north,east}
